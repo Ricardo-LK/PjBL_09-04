@@ -1,0 +1,53 @@
+.modal {
+  background-color: #1a1a2e;
+  color: white;
+  padding: 16px 24px;
+  border-radius: 16px;
+  border: 3px solid #ffcc00;
+  margin-top: 6px;
+  width: 240px;
+}
+
+.modal h2 {
+  color: #ffcc00;
+  margin: 0 0 10px;
+  font-size: 1rem;
+}
+
+.modal h3 {
+  color: #ffcc00;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  margin: 12px 0 6px;
+  border-bottom: 1px solid #ffcc00;
+  padding-bottom: 2px;
+}
+
+.modal table {
+  width: 100%;
+  font-size: 0.85rem;
+  border-collapse: collapse;
+}
+
+.modal table td {
+  padding: 3px 6px;
+  border-bottom: 1px solid #333;
+}
+
+.modal table td:first-child {
+  color: #aaa;
+  width: 130px;
+}
+
+.description {
+  font-style: italic;
+  color: #aaa;
+  font-size: 0.8rem;
+  margin-bottom: 10px;
+}
+
+.badges {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 8px;
+}

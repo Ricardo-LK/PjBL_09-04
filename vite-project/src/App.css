@@ -1,0 +1,14 @@
+h1 {
+  text-align: center;
+  color: white;
+  font-size: 2rem;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 4px black;
+  padding: 16px;
+}
+
+.container {
+  width: 100dvw;
+  min-height: 100dvh;
+  background-color: #cc0000;
+}

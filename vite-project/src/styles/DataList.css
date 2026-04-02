@@ -1,0 +1,60 @@
+.containerDataList {
+  background-color: #cc0000;
+  padding: 16px;
+  margin: 0px;
+}
+
+.pokemonGrid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.containerModal {
+  display: flex;
+  justify-content: flex-start;
+  margin: 5px 5px;
+}
+
+.dataListHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  padding: 0 10px;
+}
+
+.btnAdd {
+  background: #ffcc00;
+  color: black;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.btnAdd:hover { background: #e6b800; }
+
+.cardActions {
+  display: flex;
+  gap: 6px;
+  margin: 0 10px 6px;
+}
+
+.btnEdit, .btnDelete {
+  flex: 1;
+  border: none;
+  border-radius: 8px;
+  padding: 5px;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+.btnEdit   { background: #3a86ff; color: white; }
+.btnDelete { background: #e63946; color: white; }
+
+.btnEdit:hover   { background: #2563eb; }
+.btnDelete:hover { background: #c1121f; }

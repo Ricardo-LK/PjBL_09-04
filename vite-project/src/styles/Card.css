@@ -1,0 +1,47 @@
+.containerCard {
+  background-color: #1a1a2e;
+  color: white;
+  padding: 14px;
+  margin: 6px;
+  border: 3px solid #ffcc00;
+  border-radius: 16px;
+  width: 220px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.containerCard:hover {
+  transform: scale(1.04);
+  background-color: #16213e;
+}
+
+.containerCard h2 {
+  color: #ffcc00;
+  font-size: 1rem;
+  margin: 0 0 10px;
+}
+
+.stats, .info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3px;
+  font-size: 0.8rem;
+  margin-bottom: 8px;
+}
+
+.badge {
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: bold;
+}
+
+.legendary { background: #fef3c7; color: #92400e; }
+.mythical  { background: #ede9fe; color: #5b21b6; }
+
+.description {
+  font-size: 0.75rem;
+  color: #aaa;
+  font-style: italic;
+  margin-top: 6px;
+}
